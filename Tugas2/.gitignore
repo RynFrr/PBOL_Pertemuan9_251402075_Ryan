@@ -1,0 +1,6 @@
+# Folder data berisi materi & panduan praktikum, bukan bagian kode aplikasi
+/data
+
+# Hasil kompilasi javac/Maven tidak perlu masuk repo karena bisa dibuat ulang
+/target/
+/out/
